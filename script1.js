@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         QH Get Token
-// @version      2.8
+// @version      1
 // @description  fix token dies
 // @author       Quest Hub
 // @match        https://discord.com/*
